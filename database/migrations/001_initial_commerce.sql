@@ -50,3 +50,14 @@ CREATE INDEX IF NOT EXISTS orders_payment_state_idx ON orders(payment_state);
 
 -- Products remain unavailable until VAREL confirms final retail prices,
 -- pack labels, stock, and legal declarations.
+
+INSERT INTO products (id, name, price_paise, available_for_sale, stock_quantity) VALUES
+  ('golden-raisins-200', 'Golden Raisins', 0, FALSE, 0),
+  ('almonds-200', 'Whole Almonds', 0, FALSE, 0),
+  ('classic-cashews-200', 'Classic Cashews', 0, FALSE, 0),
+  ('pistachios-200', 'Pistachios', 0, FALSE, 0),
+  ('walnuts-200', 'Walnut Kernels', 0, FALSE, 0),
+  ('dates-250', 'Premium Dates', 0, FALSE, 0),
+  ('pumpkin-seeds-200', 'Pumpkin Seeds', 0, FALSE, 0),
+  ('gift-selection', 'The Thoughtful Gift Box', 0, FALSE, 0)
+ON CONFLICT (id) DO NOTHING;
