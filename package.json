@@ -14,7 +14,7 @@
     "react-dom": "^19.0.0",
     "lucide-react": "^0.468.0",
     "@neondatabase/serverless": "^1.2.2",
-    "@phonepe-pg/pg-sdk-node": "^2.1.0"
+    "@phonepe-pg/pg-sdk-node": "^2.0.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.0.0",
